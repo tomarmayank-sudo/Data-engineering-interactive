@@ -1,0 +1,6 @@
+{
+  "name": "Lakehouse to Scale",
+  "description": "An interactive visual learning workspace for Data Engineering and Databricks Lakehouse architecture, from fundamentals to petabyte-scale pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
